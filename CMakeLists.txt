@@ -15,7 +15,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(TH06_VITA_TITLEID "TH06NV000" CACHE STRING "Vita title ID")
-set(TH06_VITA_VERSION "1.0.0")
+set(TH06_VITA_VERSION "1.0.1")
 set(TH06_SHARED "${CMAKE_CURRENT_SOURCE_DIR}/third_party/touhou-modern-vita")
 set(TH06_TDLS "${CMAKE_CURRENT_SOURCE_DIR}/third_party/touhou_dls_common")
 # Keep build-machine paths out of the executable (__FILE__ in asserts).
@@ -78,7 +78,7 @@ foreach(f ${TH06_LICENSE_FILES})
   list(APPEND TH06_LICENSE_ARGS ${f} ${f})
 endforeach()
 vita_create_vpk(th06-vita-native.vpk ${TH06_VITA_TITLEID} th06.self
-  VERSION "01.00" NAME "Touhou 6 Native Vita"
+  VERSION "01.01" NAME "Touhou 6 Native Vita"
   FILE assets/icon0.png sce_sys/icon0.png
   ${TH06_SHADERS}/draw_v.gxp shaders/draw_v.gxp
   ${TH06_SHADERS}/draw_f.gxp shaders/draw_f.gxp
