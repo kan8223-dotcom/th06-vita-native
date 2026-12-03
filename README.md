@@ -3,6 +3,7 @@
 I found the issue in 15 minutes lol
 
 ---
+original description:
 
 # 東方紅魔郷 PS Vita ネイティブ移植（th06-vita-native）
 
