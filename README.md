@@ -1,3 +1,9 @@
+## Touhou 6 Vita port fixed because it was vibecoded and I needed to fix it myself for it to work
+
+I found the issue in 15 minutes lol
+
+---
+
 # 東方紅魔郷 PS Vita ネイティブ移植（th06-vita-native）
 
 PS Vita で東方紅魔郷を遊ぶための非公式の移植です。
