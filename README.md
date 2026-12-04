@@ -1,5 +1,7 @@
 # Touhou 6 Vita port fixed because it was vibecoded and I needed to fix it myself
 
+[🇺🇸 English](README.md) | [🇧🇷 Português (Brasil)](README_BR.md)
+
 ## Why this repo exists:
 
 basically, Claude (the AI agent used to make the original vita port) made the icon that is used in the Vita's Live Area a 2-bit 128x128 image, the resolution is correct, but the bitrate in the Live Area icon NEEDS to be an 8-bit depth image
