@@ -1,6 +1,6 @@
 # Touhou 6 Vita port fixed because it was vibecoded and I needed to fix it myself
 
-[🇺🇸 English](README.md) | [🇧🇷 Português (Brasil)](README_BR.md)
+[🇺🇸 English](README.md) | [🇧🇷 Português (Brasil)](README_PT_BR.md)
 
 ## Why this repo exists:
 
