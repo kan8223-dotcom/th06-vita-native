@@ -1,9 +1,29 @@
-## Touhou 6 Vita port fixed because it was vibecoded and I needed to fix it myself for it to work
+# Touhou 6 Vita port fixed because it was vibecoded and I needed to fix it myself
 
-I found the issue in 15 minutes lol
+## Why this repo exists:
+
+basically, Claude (the AI agent used to make the original vita port) made the icon that is used in the Vita's Live Area a 2-bit 128x128 image, the resolution is correct, but the bitrate in the Live Area icon NEEDS to be an 8-bit depth image
+
+And because of this small issue, when you try to install the VPK within your Vita, it simply can't install the package and shows an error (Error 0x8010113D) that is related to .png images in the package, and simply changing the image to an 128x128 8-bit png, it fucking worked, that's why I don't like vibecoding.
+
+## Changes made in this fork
+
+- **The icon is a goofy image of Reimu** instead of the ass AI slop icon that made the whole fucking VPK do not work
+- **[TITLE] and [STITLE] changed** **from "Touhou 6 Vita Native"** (that's honestly a very bad name for a homebrew) **just to "Touhou 6 EOSD"**, that is way cleaner and feels more official
+
+Even tough I made those changes, everything else is unchanged compared to the original.
+
+## Testing the fork 
+*(which the person who "did" the OG port probably didn't)*
+
+- Tested installation on a OLED PS Vita using VitaShell 2.02.
+- The original VPK failed to install with error `0x8010113D`.
+- Replacing `sce_sys/icon0.png` with a 128×128, 8-bit PNG allowed the modified VPK to install successfully.
+
+**Note:** The exact root cause has not been independently verified beyond this test.
 
 ---
-original description:
+## original version description:
 
 # 東方紅魔郷 PS Vita ネイティブ移植（th06-vita-native）
 
